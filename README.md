@@ -1,4 +1,4 @@
-# Taller 8 — Streams API: Total de cosecha por provincia
+# Taller 8 — Streams API: Total de cosecha por Provincia
 
 **Programación 3 · Orientada a Objetos Avanzada**
 Universidad Agraria del Ecuador · Facultad de Ciencias Agrarias
