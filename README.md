@@ -1,6 +1,6 @@
 # Taller 8 — Streams API: Total de cosecha por Provincia
 
-**Programación 3 · Orientada a Objetos Avanzada**
+**Programación 3 · Orientada a Objetos Avanzada POO**
 
 Universidad Agraria del Ecuador · Facultad de Ciencias Agrarias
 Período 2026-2027 · Paralelo 4SC · Grupo número 08
