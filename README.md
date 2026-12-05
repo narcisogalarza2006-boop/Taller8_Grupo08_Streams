@@ -3,6 +3,7 @@
 **Programación 3 · Orientada a Objetos Avanzada POO**
 
 Universidad Agraria del Ecuador · Facultad de Ciencias Agrarias
+Dr. Jacobo Bucaram Ortiz 
 Período 2026-2027 · Paralelo 4SC · Grupo número 08
 
 ---
